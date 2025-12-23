@@ -1,6 +1,6 @@
 // --- CONFIGURATION --- //
 const CONFIG = {
-    FILE_ID: "1MyyNCleY9ct5sL4tQ_f_hUpDNDFNCT0F"
+    FILE_ID: "15o6l-tPtThkvzUrSWQui_eeArhQelaP6"
 };
 
 // --- AUTO-GENERATED URLS --- //
@@ -9,7 +9,7 @@ const DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${CONFIG.FI
 
 // --- LOGIC --- //
 
-// 1. Download Button
+// Download Button
 function downloadCertificate() {
     const link = document.createElement("a");
     link.href = DOWNLOAD_URL;
@@ -19,7 +19,7 @@ function downloadCertificate() {
     document.body.removeChild(link);
 }
 
-// 2. PDF Viewer
+// PDF Viewer
 window.addEventListener("DOMContentLoaded", () => {
     const iframe = document.getElementById("cert-preview");
     if (iframe) {
